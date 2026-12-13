@@ -7,6 +7,14 @@
 
 This is the public changelog for Lemon Latitude, a Windows image editor with local AI tools. Each entry covers a version that’s available from the Lemon website.
 
+## 2026.1.26 — December 12, 2026
+
+- Use the **Completed** filter to find finished images in the gallery.
+- See which interrupted jobs you can retry and recover work when the queue resumes.
+- Reuse prompts and settings in AI Edit.
+
+[Download Lemon Latitude 2026.1.26 for Windows](https://lemonlatitude.com/download)
+
 ## 2026.1.25 — December 11, 2026
 
 - Move images directly into an unlocked Lockbox session.
